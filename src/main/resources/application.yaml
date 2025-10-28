@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/securityDB
+    username: postgres
+    password: 161072
+  jpa:
+    hibernate:
+      dll-auto: update
+  security:
+    filter:
+      dispatcher-types: REQUEST,ASYNC,ERROR
